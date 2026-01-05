@@ -1,0 +1,10 @@
+d_model=192
+d_state=16
+d_conv=4
+expand=2
+d_inner=384
+dt_rank=12
+bimamba_type=v2
+if_divide_out=True
+batch_size=1
+seq_len=197
